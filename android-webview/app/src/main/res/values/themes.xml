@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.DipzStore" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#7C3AED</item>
+        <item name="colorPrimaryVariant">#5B21B6</item>
+        <item name="colorSecondary">#00D4FF</item>
+        <item name="android:statusBarColor">#05060D</item>
+        <item name="android:navigationBarColor">#05060D</item>
+    </style>
+</resources>

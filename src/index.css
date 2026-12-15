@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #05060d;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 15% -10%, rgba(147, 51, 234, 0.18), transparent 60%),
+      radial-gradient(ellipse 70% 45% at 85% 0%, rgba(0, 212, 255, 0.14), transparent 55%);
+    min-height: 100vh;
+  }
+
+  .font-display {
+    font-family: 'Orbitron', 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Efek kartu & neon futuristik */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(16, 19, 36, 0.88), rgba(9, 11, 22, 0.94));
+  border: 1px solid rgba(139, 92, 246, 0.22);
+  backdrop-filter: blur(14px);
+}
+
+.neon-card {
+  background: linear-gradient(155deg, rgba(19, 22, 42, 0.92), rgba(9, 11, 22, 0.96));
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.neon-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(168, 85, 247, 0.65);
+  box-shadow: 0 14px 36px -10px rgba(147, 51, 234, 0.35), 0 0 18px -4px rgba(0, 212, 255, 0.28);
+}
+
+.btn-neon {
+  background: linear-gradient(135deg, #7c3aed 0%, #9333ea 45%, #0284c7 100%);
+  box-shadow: 0 6px 24px -6px rgba(147, 51, 234, 0.55);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-neon:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+  box-shadow: 0 10px 30px -6px rgba(0, 212, 255, 0.55);
+}
+
+.btn-neon:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, rgba(30, 41, 59, 0.45) 25%, rgba(71, 85, 105, 0.45) 50%, rgba(30, 41, 59, 0.45) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}

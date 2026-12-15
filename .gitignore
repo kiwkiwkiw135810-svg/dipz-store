@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+public/uploads/*
+!public/uploads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
