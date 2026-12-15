@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: dipz-store
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: PAYMENT_GATEWAY
+        value: midtrans
+      - key: MIDTRANS_IS_PRODUCTION
+        value: "false"
+      - key: CS_WHATSAPP_NUMBER
+        value: "6281234567890"
