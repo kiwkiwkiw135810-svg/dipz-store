@@ -1,4 +1,12 @@
+import { staticApiFetch } from './staticApi';
+
+const IS_STATIC = import.meta.env.VITE_STATIC_MODE === 'true';
+
 export async function apiFetch(path, options = {}) {
+  if (IS_STATIC) {
+    return staticApiFetch(path, options);
+  }
+
   const isFormData = options.body instanceof FormData;
   const headers = isFormData
     ? { ...(options.headers || {}) }

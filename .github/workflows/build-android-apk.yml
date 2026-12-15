@@ -6,7 +6,7 @@ on:
       store_url:
         description: 'URL Website DIPZ.STORE (contoh: https://dipz.store)'
         required: false
-        default: 'http://10.0.2.2:3000'
+        default: 'https://kiwkiwkiw135810-svg.github.io/dipz-store/'
 
 jobs:
   build-apk:

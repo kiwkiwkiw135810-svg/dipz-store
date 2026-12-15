@@ -2,7 +2,7 @@
   "name": "DIPZ.STORE — Toko Game Digital",
   "short_name": "DIPZ.STORE",
   "description": "Toko game digital profesional Indonesia untuk top up Diamond, UC, Koin, dan Voucher Game.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#05060d",
@@ -10,7 +10,7 @@
   "lang": "id",
   "icons": [
     {
-      "src": "/icons/dipz-icon.svg",
+      "src": "./icons/dipz-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"

@@ -14,9 +14,8 @@ android {
         versionCode = 1
         versionName = "1.0.0"
 
-        // Ganti URL ini ke domain produksi DIPZ.STORE Anda (mis: https://dipz.store)
-        // Untuk pengujian lokal di Android Emulator gunakan http://10.0.2.2:3000
-        buildConfigField("String", "STORE_URL", "\"http://10.0.2.2:3000\"")
+        // URL Live DIPZ.STORE di GitHub Pages (dapat diganti ke domain kustom Anda)
+        buildConfigField("String", "STORE_URL", "\"https://kiwkiwkiw135810-svg.github.io/dipz-store/\"")
     }
 
     buildTypes {
